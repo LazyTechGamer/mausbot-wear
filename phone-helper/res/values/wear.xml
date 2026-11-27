@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <!-- Tells MausBot on the watch that this phone can pass its messages on over Tailscale. -->
+  <string-array name="android_wear_capabilities"><item>mausbot_relay</item></string-array>
+</resources>

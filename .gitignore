@@ -1,0 +1,15 @@
+# secrets and local config
+signing/
+config.properties
+*.p12
+*.jks
+*.keystore
+.storepass
+key.txt
+# build output and downloaded libraries
+out/
+libs/
+*/build/
+*.apk
+*.idsig
+__pycache__/
