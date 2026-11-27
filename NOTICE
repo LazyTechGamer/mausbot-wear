@@ -1,0 +1,12 @@
+MausBot Wear
+Copyright 2026 LazyTechGamer
+
+This product is an independent community add-on for OpenMausBot
+(https://github.com/milind-soni/OpenMausBot) and is not an official OpenMausBot project.
+
+The MausBot mascot artwork in art/ and the apps' launcher icons were adapted from
+OpenMausBot, licensed under the Apache License, Version 2.0.
+
+Google Play services (Wearable, Base, Basement, Tasks) and AndroidX libraries are downloaded at
+build time by scripts/fetch-libs.sh from Google's Maven repository and are not redistributed here.
+They are subject to their own licence terms.
